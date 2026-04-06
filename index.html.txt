@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You ❤️</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #ffe6f0;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      padding: 50px;
+    }
+    h1 {
+      font-size: 40px;
+    }
+    p {
+      font-size: 20px;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      background: #ff4d88;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    #proposal {
+      display: none;
+      margin-top: 30px;
+      font-size: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Hey [ciel] ❤️</h1>
+  <p>From the moment we met, everything changed.</p>
+  <p>You make my life better every single day.</p>
+
+  <button onclick="showProposal()">Click here</button>
+
+  <div id="proposal">
+    💍 Will you marry me? 💍
+  </div>
+</div>
+
+<script>
+  function showProposal() {
+    document.getElementById("proposal").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
